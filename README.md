@@ -4,7 +4,7 @@ A responsive online store front end built with React. It shows real product data
 
 **Live link:** https://your-project-name.vercel.app
 
-**GitHub repository:** https://github.com/priya-07-G/react-storefront
+**GitHub repository:** https://github.com/priya-07-G/react--storefront
 
 ---
 
@@ -53,22 +53,25 @@ A responsive online store front end built with React. It shows real product data
 ### Desktop
 
 **Home page**
-![alt text](<Screenshot 2026-12-13 212347.png>)
+![alt text](screenshots/home.png)
+
 
 **Product details page**
-![alt text](<Screenshot 2026-12-13 213851.png>)
+
+![alt text](screenshots/details.png)
+
 **Cart page**
-![alt text](<Screenshot 2026-12-13 212840.png>)
+
+![alt text](screenshots/card.png)
+
 ### Mobile
 
-**Home page**
+** Mobile Home page**
+![alt text](screenshots/mobile-home.png)
 
-![alt text](<Screenshot 2026-12-13 213511.png>)
+** Mobile Cart page**
 
-**Cart page**
-
-![alt text](<Screenshot 2026-12-13 214006.png>)
-
+![alt text](screenshots/mobile-cart.png)
 ---
 
 ## Setup Steps
